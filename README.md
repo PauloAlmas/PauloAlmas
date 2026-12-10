@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/almas-dev-studio-logo.png" alt="Almas Dev Studio" width="360" /></p>
+
 # 👋 Paulo Almas — Almas Dev Studio
 
 **Father & Son Indie Dev Studio** · Building offline-first Android apps, web games, and lightweight utilities using **AI-augmented software development**, iterative architecture, and Computer Engineering principles.
