@@ -1,7 +1,8 @@
 # 👋 Paulo Almas — Almas Dev Studio
 
-Indie builder & vibe coder behind **Almas Dev Studio** — offline-first Android apps & games, built with AI pair-programming.
-*Builder indie & vibe coder por trás da **Almas Dev Studio** — apps e jogos Android offline-first, feitos com programação em par com IA.*
+**Father & Son Indie Dev Studio** · Building offline-first Android apps, web games, and lightweight utilities using **AI-augmented software development**, iterative architecture, and Computer Engineering principles.
+
+***Estúdio Indie Pai & Filho** · A desenvolver apps Android offline-first, jogos web e utilitários leves com **desenvolvimento de software aumentado por IA**, arquitetura iterativa e princípios de Engenharia Informática.*
 
 ---
 
