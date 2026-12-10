@@ -8,7 +8,7 @@ Building offline-first Android apps, web games, and lightweight utilities using 
 
 ---
 
-## Projects · Projetos
+## 🧩 Projects · Projetos
 
 | 🧮 **Graveto Calc — Travel Expenses** | 💰 **Graveto** |
 | :---: | :---: |
